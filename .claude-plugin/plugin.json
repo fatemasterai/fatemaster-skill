@@ -5,7 +5,7 @@
   "version": "0.2.0",
   "author": { "name": "FateMaster", "url": "https://fatemaster.ai" },
   "homepage": "https://fatemaster.ai",
-  "repository": "https://github.com/pomodiary/fatemaster-skill",
+  "repository": "https://github.com/fatemasterai/fatemaster-skill",
   "license": "Apache-2.0",
   "keywords": ["bazi", "four-pillars", "ziwei", "zi-wei-dou-shu", "chinese-astrology", "saju", "八字", "紫微斗数"]
 }

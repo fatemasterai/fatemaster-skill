@@ -15,13 +15,13 @@ Charts come from the same calculation the fatemaster.ai website uses: true solar
 **Any agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenClaw, …)** via [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add pomodiary/fatemaster-skill
+npx skills add fatemasterai/fatemaster-skill
 ```
 
 **Claude Code plugin:**
 
 ```
-/plugin marketplace add pomodiary/fatemaster-skill
+/plugin marketplace add fatemasterai/fatemaster-skill
 /plugin install fatemaster@fatemaster
 ```
 
