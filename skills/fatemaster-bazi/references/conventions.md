@@ -2,7 +2,7 @@
 
 Charts are calculated by fatemaster.ai with the same code and settings as its website charts.
 
-- **True solar time (真太阳时)**: on by default for BaZi when coordinates are given. Local clock time is corrected by longitude against the standard meridian of the country/time zone, plus the equation of time. The output shows the corrected time and the offset in minutes. Zi Wei uses clock time unless `--true-solar` is passed (same default as the website).
+- **True solar time (真太阳时)**: on by default for both BaZi and Zi Wei when coordinates are given, same as the website. Local clock time is corrected by longitude against the standard meridian of the country/time zone, plus the equation of time. The output shows the corrected time and the offset in minutes. Pass `--no-true-solar` to use clock time as-is.
 - **Standard meridian**: taken from the country code (e.g. CN = 120°E) or else from the IANA time zone. Historic rules, such as regional time zones in China before 1949, are applied. When a rule is ambiguous, a ⚠ warning appears in the output.
 - **Year and month pillars** change at solar terms (立春 for the year, 节 for months), not at lunar New Year or the 1st of the month.
 - **Hour pillar / Zi hour**: by default 23:00 belongs to the next day (子时换日). With `--zi-split` (早晚子时), 23:00–24:00 keeps the current day's day pillar.

@@ -28,7 +28,7 @@ Birth flags (person 2 for "match": --date2 --time2 --gender2 --lat2 --lng2 --cou
   --country CC          ISO 3166 country code, e.g. CN, TW, US (decides standard meridian / DST rules)
   --tz Area/City        IANA time zone of the birth place, e.g. Asia/Shanghai, America/New_York
   --no-true-solar       Use clock time as-is (no longitude correction; then no place is needed)
-  --true-solar          Zi Wei only: turn true solar time on (off by default, same as the website)
+  --true-solar          Force true solar time on (default: on when the birth place supports it, same as the website)
   --zi-split            Early/late Zi hour (早晚子时): 23:00-24:00 stays on the same day
   --dst yes|no          Override the daylight-saving guess for historic DST periods
 
