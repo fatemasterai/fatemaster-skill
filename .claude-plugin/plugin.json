@@ -1,0 +1,11 @@
+{
+  "name": "fatemaster",
+  "displayName": "FateMaster — BaZi & Zi Wei charts",
+  "description": "Chinese astrology charts from fatemaster.ai: BaZi / Four Pillars, Zi Wei Dou Shu and two-person compatibility, with true solar time.",
+  "version": "0.2.0",
+  "author": { "name": "FateMaster", "url": "https://fatemaster.ai" },
+  "homepage": "https://fatemaster.ai",
+  "repository": "https://github.com/pomodiary/fatemaster-skill",
+  "license": "Apache-2.0",
+  "keywords": ["bazi", "four-pillars", "ziwei", "zi-wei-dou-shu", "chinese-astrology", "saju", "八字", "紫微斗数"]
+}

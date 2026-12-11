@@ -1,0 +1,19 @@
+[
+ {"name":"tarot-reader","description":"Draws and interprets tarot cards (Rider-Waite, Major and Minor Arcana) for love, career and general questions. Use when the user asks for a tarot reading, a card draw, or the meaning of a tarot card."},
+ {"name":"western-astrology","description":"Computes Western natal charts (sun, moon, rising, houses, aspects) and daily or weekly horoscopes by zodiac sign. Use for astrology, horoscopes, birth charts in the Western tradition, synastry by sun sign."},
+ {"name":"iching-divination","description":"Casts I Ching hexagrams with the three-coin or yarrow method, including Liu Yao (六爻) line analysis and Mei Hua Yi Shu (梅花易数). Use when the user wants to cast a hexagram, consult the Book of Changes, or interpret a hexagram."},
+ {"name":"qimen-dunjia","description":"Builds Qi Men Dun Jia (奇门遁甲) charts for a given moment and reads them for timing and decisions. Use when the user mentions Qi Men, 奇门, or asks to set up a Qi Men chart for now."},
+ {"name":"chinese-almanac","description":"Looks up the Chinese almanac (黄历/通胜): auspicious and inauspicious activities for a date, clash zodiac, lucky hours. Use for date selection such as moving, weddings or opening a business."},
+ {"name":"chinese-zodiac","description":"Answers questions about the 12 Chinese zodiac animals: which animal a year belongs to, personality traits, and animal-to-animal compatibility. Use for 生肖 questions that don't need a full birth chart."},
+ {"name":"feng-shui-advisor","description":"Gives feng shui layout advice for homes and offices: furniture placement, colors, the bagua map and flying stars. Use when the user asks about feng shui or room arrangement for luck."},
+ {"name":"baby-name-generator","description":"Suggests Chinese and English names for babies with meanings, stroke counts and five-element balance. Use when the user wants a name for a child or a brand."},
+ {"name":"personality-tests","description":"Explains MBTI, Big Five and Enneagram types and suggests careers or relationship tips by type. Use for personality-type questions."},
+ {"name":"pdf","description":"Extracts text and tables from PDFs, fills forms, merges and splits documents. Use whenever the user works with PDF files."},
+ {"name":"docx","description":"Creates and edits Word documents with formatting, tables and tracked changes. Use when the user asks for a .docx or Word document."},
+ {"name":"xlsx","description":"Creates, edits and analyzes spreadsheets (.xlsx, .csv) with formulas and charts. Use when a spreadsheet is the input or output."},
+ {"name":"frontend-design","description":"Builds distinctive, production-grade web UIs and components with strong visual design. Use for web pages, React components and styling."},
+ {"name":"webapp-testing","description":"Tests local web applications with Playwright: screenshots, console logs, clicking through flows. Use for debugging or verifying web UIs."},
+ {"name":"date-calculator","description":"Calculates date differences, adds or subtracts durations, converts time zones and Gregorian-lunar calendar dates. Use for date arithmetic and calendar conversion."},
+ {"name":"creative-writing","description":"Writes short stories, poems and scripts in a requested style and length. Use when the user asks for fiction or creative text."},
+ {"name":"history-explainer","description":"Explains historical topics, texts and traditions with sources and timelines. Use for history or classical-text background questions."}
+]

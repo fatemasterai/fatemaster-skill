@@ -1,0 +1,11 @@
+{
+  "name": "fatemaster",
+  "owner": { "name": "FateMaster", "url": "https://fatemaster.ai" },
+  "plugins": [
+    {
+      "name": "fatemaster",
+      "source": "./",
+      "description": "BaZi / Four Pillars, Zi Wei Dou Shu and compatibility charts from fatemaster.ai (true solar time, solar terms, early/late Zi hour)."
+    }
+  ]
+}
