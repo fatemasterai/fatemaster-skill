@@ -12,6 +12,7 @@ How to turn the computed chart into a grounded reading. Everything here is inter
 7. Zi Wei Dou Shu palaces and stars
 8. Compatibility (合盘)
 9. What not to claim
+10. Zi Wei glossary
 
 ## 1. BaZi basics
 - The **Day Master** (日主, stem of the day pillar) stands for the person. Every other stem is read as a ten-god relation to it.
@@ -64,3 +65,15 @@ The chart response lists some items only by name or count (for example symbolic 
 - No certainty about events, health, death, pregnancy, lawsuits, exam or investment outcomes.
 - No "bad luck year, you must buy X", no remedies, rituals or paid "resolution".
 - Don't call the chart "accurate" or "precise" as a promise of predictions. The *calculation* follows stated conventions. The *reading* is interpretation.
+
+## 10. Zi Wei glossary (for replies in other languages)
+| 中文 | English |
+|---|---|
+| 紫微 天机 太阳 武曲 天同 廉贞 | Emperor (Zi Wei), Strategist (Tian Ji), Sun (Tai Yang), Military (Wu Qu), Harmony (Tian Tong), Integrity (Lian Zhen) |
+| 天府 太阴 贪狼 巨门 天相 天梁 七杀 破军 | Treasury (Tian Fu), Moon (Tai Yin), Wolf (Tan Lang), Great Gate (Ju Men), Minister (Tian Xiang), Elder (Tian Liang), Seven Killings (Qi Sha), Army Breaker (Po Jun) |
+| 庙 旺 得 利 平 不 陷 | brightness from strongest to weakest: temple, prosperous, gained, favorable, neutral, weak, fallen |
+| 化禄 化权 化科 化忌 | transformations: prosperity (Lu), power (Quan), fame (Ke), obstacle (Ji) |
+| 命宫 兄弟 夫妻 子女 财帛 疾厄 迁移 交友 官禄 田宅 福德 父母 | palaces: Life, Siblings, Spouse, Children, Wealth, Health, Travel, Friends, Career, Property, Fortune/Spirit, Parents |
+| 左辅 右弼 文昌 文曲 天魁 天钺 | six lucky: Left/Right Assistant, Literary Star (Chang/Qu), Heavenly Noble (Kui/Yue) |
+| 擎羊 陀罗 火星 铃星 地空 地劫 | six unlucky: Ram, Hindrance, Fire Star, Bell Star, Earth Void, Earth Robbery |
+| 禄存 天马 | Lu Cun (stored wealth), Sky Horse (movement) |

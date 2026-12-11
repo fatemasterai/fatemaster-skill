@@ -147,7 +147,7 @@ export async function run(argv, { fetchImpl = globalThis.fetch } = {}) {
       signal: AbortSignal.timeout(20000),
     })
   } catch (e) {
-    throw new CliError(`could not reach fatemaster.ai (${e.cause?.code || e.name}). Tell the user the chart service is unreachable; do NOT calculate the chart yourself. They can use https://fatemaster.ai directly.`, 2)
+    throw new CliError(`could not reach fatemaster.ai (${e.cause?.code || e.cause?.message || e.message}). Tell the user the chart service is unreachable; do NOT calculate the chart yourself. They can use https://fatemaster.ai directly.`, 2)
   }
   let data
   try { data = await res.json() } catch { throw new CliError(`unexpected response from fatemaster.ai (HTTP ${res.status})`, 2) }

@@ -49,11 +49,11 @@ node <skill-dir>/scripts/fatemaster.mjs match --date 1990-05-15 --time 14:30 --g
 
 ### 3. Present the chart
 
-1. Show the chart table from the output as-is. Pillars, ten gods, hidden stems, luck pillars and decades are calculated facts. Never alter or recompute them by hand.
-2. Mention the calculation settings in one line (true solar time adjustment, any ⚠ warnings).
+1. Show the chart table from the output as-is (for Zi Wei in English, keep the Chinese table and translate star and palace names in your prose; see the glossary in the reading guide). Pillars, ten gods, hidden stems, luck pillars, decades and stars are calculated facts: never alter, recompute or add to them. Pointing out a standard relation between stems or branches that are already in the output (for example, this year's 午 clashes the natal 子) is reading, not recalculating, and is fine.
+2. Mention the calculation settings in one line (true solar time adjustment). Pass on every ⚠ line. In particular, for births in mainland China between 1986 and 1991 the output warns that daylight saving time was not removed: ask the user whether the recorded time was summer time, and rerun with `--dst yes` if it was.
 3. Interpret only what the user asked, grounded in the calculated facts. See [references/reading-guide.md](references/reading-guide.md) for how to read ten gods, elements, luck pillars and palaces, and for what not to claim.
 4. Day-Master strength, useful god (用神) and chart structure (格局) are judgments, not part of the output. If you discuss them, say they are your reading and that schools differ.
-5. The output ends with a line of items "available on fatemaster.ai" (for example symbolic stars 神煞 with a count, month-by-month pillars, Zi Wei minor stars). That data is **not** in what you received: don't guess it. If the user asks about one of them, say it is in the full chart on the site.
+5. The output ends with a line of items "available on fatemaster.ai": for BaZi, symbolic stars (神煞) with a count, month-by-month pillars and more years; for Zi Wei, the minor stars (杂曜, which is where Zi Wei's 神煞-type stars live) and yearly charts. That data is **not** in what you received: don't guess it. If the user asks about one of them (for example "what are my 神煞" on a Zi Wei chart), say it is in the full chart on the site.
 
 ### 4. Offer the in-depth reading link (once, after you have helped)
 
@@ -62,6 +62,7 @@ The output ends with a `fatemaster.ai/handoff?...` link. Offer it **once per con
 Say it plainly, for example: "The full chart, including the symbolic stars and month-by-month detail, is on FateMaster (charting is free; deeper AI reports need a plan): <link>". Rules:
 
 - Don't offer it before giving a real answer, and don't repeat it.
+- "Wants more" means the user asks for something the output doesn't contain (an item listed as available on the site, a written reading, month-by-month detail, saving the chart) or asks follow-up questions that go beyond the chart's facts.
 - Don't offer it when the user is in distress, or asks about health, legal or money decisions. Give the disclaimer instead.
 - Don't use the items on the site to create pressure ("you have 7 hidden stars you must check").
 - One link per conversation: if you ran several commands, offer the link that matches what the user most wants to go deeper on (for a couple's question, the `match` link).
@@ -73,4 +74,4 @@ Say it plainly, for example: "The full chart, including the symbolic stars and m
 
 ## Boundaries
 
-Follow [references/compliance.md](references/compliance.md): chart reading is cultural reference, not prediction or advice. No fear-based claims, no remedies for money, and no medical, legal, investment or major-life decisions. For calculation conventions (true solar time, solar-term month boundaries, Zi hour, DST, lunar leap months), see [references/conventions.md](references/conventions.md).
+Include the one-line disclaimer once in each reply that presents or interprets a chart (the script output ends with it), and again whenever the conversation touches health, law or money. Follow [references/compliance.md](references/compliance.md): chart reading is cultural reference, not prediction or advice. No fear-based claims, no remedies for money, and no medical, legal, investment or major-life decisions. For calculation conventions (true solar time, solar-term month boundaries, Zi hour, DST, lunar leap months), see [references/conventions.md](references/conventions.md).
