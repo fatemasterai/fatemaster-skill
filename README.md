@@ -1,5 +1,7 @@
 # FateMaster skill — BaZi & Zi Wei charts for AI assistants
 
+**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+
 An [Agent Skill](https://agentskills.io) that connects Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenClaw and other AI assistants to [fatemaster.ai](https://fatemaster.ai)'s Chinese astrology charts:
 
 - **BaZi / Four Pillars of Destiny (八字 · 四柱)**: pillars, ten gods, hidden stems, five-element count, clashes and combinations, luck pillars (大运), this year's and next year's annual pillars (流年)
